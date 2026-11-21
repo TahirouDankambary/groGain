@@ -1,104 +1,104 @@
 
  [
    {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFSIBWCa5LfibOX31bgbktuMNwi1128srCU7wsFD9YwQ&s=10",
-    "name1": "Krasnodar",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNA1FqPnqvIjFTjf1zuT0U7WiEY4tLVDigQ_ZeVnO3xQ&s",
-    "name2": "Druzhba Maykop",
-    "champ": "Football. Matchs amicaux de clubs. Top",
-    "heure": "12H00",
-    "date": "15/11/2026",
-    "pro": "V1 ET TM (3.5)- NON"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_7owq_47E7hHOYR8_Qv0c4BvXeetIf5Itk7EC9O0oQQ&s",
+    "name1": "Machester City",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZr2Hcf_uDkGqJm6nTZxB5D9e_ySRpzQM9xZmvWX4vjQ&s=10",
+    "name2": "Fulham",
+    "champ": "Football. Angleterre. Premier League",
+    "heure": "12H30",
+    "date": "21/11/2026",
+    "pro": "1X2: V1"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBt_oBkqHC7-yHrxXyKckoEzyI6v8iHHpAqZH-KAUuZg&s=10",
-    "name1": "Hambourg",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVJak7iglL9lKw-hjmQlon-4rLivI3MV3Cw36DlNWDyg&s=10",
-    "name2": "Hajduk Split",
-    "champ": "Football. Matchs amicaux de clubs. Top",
-    "heure": "14H00",
-    "date": "15/11/2026",
-    "pro": "1X"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwDINgj2dS1si6hz4AsYrwm8DVzOnB-pYZ2YPewOJXsw&s=10",
+    "name1": "Newcastle United",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK_vcfO-A0toLZIytdy7tBcyBp6SS6s5vX_LZeACoHJQ&s",
+    "name2": "Arsenal",
+    "champ": "Football. Angleterre. Premier League",
+    "heure": "17H30",
+    "date": "21/11/2026",
+    "pro": "2X"
   },
     {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSijMvrGBwbyhxFrvl-BdqbFAZ0pny9a5v_Cv47yHiaFw&s",
-    "name1": "Zénith Saint-Pétersbourg",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsfwwCPmqULyMB8le43-eQ24R-H_YEmFx2Q_4_wUwkOQ&s=10",
-    "name2": "Trabzonspor",
-    "champ": "Football. Matchs amicaux de clubs. Top",
-    "heure": "14H00",
-    "date": "15/11/2026",
-    "pro": "1X ET TP (2.5)- OUI"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc8HwyxhS2jGqg_5QZLj3xm12HSO3vIC36zWQdd1BPig&s",
+    "name1": "Eintracht Frankfurt",
+    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/6/66/Logo_TSG_1899_Hoffenheim_2025.svg/1280px-Logo_TSG_1899_Hoffenheim_2025.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name2": "TSG 1899 Hoffenheim",
+    "champ": "Football. Allemagne. Bundesliga",
+    "heure": "14H030",
+    "date": "21/11/2026",
+    "pro": "Deux équipe vont Marquer: OUI"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIB5mqnGOM8_uMhPcPPm0abLGdBmmUUIi3BqvTimiTQA&s=10",
-    "name1": "Ténérife",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM71LNfcYxkKhwcQpHNHQRgOmWRxahcZmmshOaHENJHA&s=10",
-    "name2": "AD Ceuta FC",
-    "champ": "Football. Espagne. Division 2",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZUI8s68TcwjlBZTAELHX_bSnz9BhFES5wi-rp-gMyGg&s=10",
+    "name1": "Bayern 04 Leverkusen",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyQFslqMMTAvWXdhBhyXVfy069QOZy1F8fyqCo9x-45Q&s=10",
+    "name2": "Paterborn 07",
+    "champ": "Football. Allemagne. Bundesliga",
+    "heure": "14H30",
+    "date": "21/11/2026",
+    "pro": "1X2: V1"
+  },  
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhFT-cjWGNpOMLuiXDzrw_-U4KUFT0-RAJa0HKaZ_hrA&s=10",
+    "name1": "Borussia Monchengladbach",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE5GfiRYDTH7m731WflvSxIgPk8smJoHOr54qZPjPoLQ&s=10",
+    "name2": "Borussia Dortmund",
+    "champ": "Football. Allemagne. Bundesliga",
+    "heure": "14H30",
+    "date": "21/11/2026",
+    "pro": "2X ET TP ((1.5)- OUI"
+  },
+  {
+    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0BsZDKoFP51CEGPYKS94kppZV2mvln-Cb1oqDm94rTg&s=10",
+    "name1": "Elversberg",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzA9lUtnRMgCmsOmeD_86unK4RXzNyC1YBL4QCYPSmJA&s=10",
+    "name2": "Fribourg",
+    "champ": "Football. Allemagne. Bundesliga",
+    "heure": "14H30",
+    "date": "21/11/2026",
+    "pro": "Double chance: 2X"
+  },  
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmzhjEEABv1D0Hp4ZWZumIVIbJSQGEwNN1kEQpebmOTA&s",
+    "name1": "Deportivo Alaves",
+    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/d/d3/Logo_RC_Deportivo_2026.svg/1280px-Logo_RC_Deportivo_2026.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name2": "Deportivo de A Coruna",
+    "champ": "Football. Espagne. La Liga",
     "heure": "13H00",
-    "date": "15/11/2026",
-    "pro": "Total: (+2)"
-  },  
-  {
-    "photo1": "https://upload.wikimedia.org/wikipedia/fr/5/5f/Logo_Granada_CF.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
-    "name1": "Granada",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQuUNE8fBGY58erHOXsDbpGC8Nphp0_IG2zARHRrhP_g&s=10",
-    "name2": "Union Deportiva Las Palmas",
-    "champ": "Football. Espagne. Division 2",
-    "heure": "15H15",
-    "date": "15/11/2026",
-    "pro": "12"
-  },
-  {
-    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-ERUKQGksux91E21Fz-wyfoLL8yEIbYummy01Jr-pg&s=10",
-    "name1": "SD Eibar",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy1RgTqwJrYkg6-S6C9GL-Ef4N6e9d5wI44Q4ppYRkfg&s",
-    "name2": "Cadiz",
-    "champ": "Football. Espagne. Division 2",
-    "heure": "17H30",
-    "date": "15/11/2026",
-    "pro": "Total: (+2)"
-  },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwLlx2YY_wFrfykViLvLKehcq0RZ_9-2RP5eoVAKVX9A&s",
-    "name1": "Eldense",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYy6vMPELQPgplKlYZ4KHpxfex0Y0A0dqr0QqTY5hvcA&s=10",
-    "name2": "Sabadell",
-    "champ": "Football. Espagne. Division 2",
-    "heure": "17H30",
-    "date": "15/11/2026",
-    "pro": "12"
+    "date": "21/11/2026",
+    "pro": "Double chance: 1X"
    },  
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQF7r_tGzZlw1fS1zRup_zh-aOs_ZnWumiip8hCjE3sA&s",
-    "name1": "Sochi",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0rSylThNIxej6TAcNSv17NFrKWZEfeWYt_ZRWTYlmQ&s=10",
-    "name2": "Chinnik Laroslavl",
-    "champ": "Football. Championnat de Russie. 1ère ligue",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiQu68VvJa9Wq1HLjHvDwblbg5AXQQIdDjONRovWI57g&s=10",
+    "name1": "Como",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmVBZoUTGMMEQj_uayTSXMBliq2H-K33lvGlqyqpkjcA&s",
+    "name2": "Cagliari Calcio",
+    "champ": "Football. Italie. Série A",
     "heure": "14H00",
-    "date": "15/11/2026",
-    "pro": "Total: (+2)"
-   },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVzN8r9lzlUvXr0EbtEKnBk5wq-dNOvtHkYhBUOCKTGA&s=10",
-    "name1": "Atlas Paillade Montpellier",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJaVFPupW_EtROkncm96Wqy2TEOQ9LkLLrUYOv4WyhJA&s=10",
-    "name2": "AS cames",
-    "champ": "Football. Coupe de France",
-    "heure": "14H00",
-    "date": "15/11/2026",
+    "date": "21/11/2026",
     "pro": "1X2: V2"
    },  
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7u7X1RVs9gQCzYg36PQvYZVLOpsYHvCm7FM-gYDiTUA&s",
-    "name1": "GFFA Rumilly Vallieres",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiWaC_Ra8YvnT1R--SGXOhMrbQgCoYk75tWagvhQhRgg&s=10",
-    "name2": "AS Saint-Etienne",
-    "champ": "Football. Coupe de France",
-    "heure": "14H00",
-    "date": "15/11/2026",
-    "pro": "Equipe qui va se qualifier pour le prochain tour: Equipe 2"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjn0yLa9cqoL0FBOrSANQ16x7E-M2ukJX4mFJT4YKPAQ&s=10",
+    "name1": "Parma",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSnM9utEsA8fsEDkwL-eCO6xk33jpZqlTzbd2LMteCg&s=10",
+    "name2": "Roma",
+    "champ": "Football. Italie. Série A",
+    "heure": "17H00",
+    "date": "21/11/2026",
+    "pro": "1X2: V2"
+   },  
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNYAl4ejUrw8HcYVBEaTftGd-1pVbHLWfsuM83val9-A&s=10",
+    "name1": "SSC Naples",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFfBuwZy_y2mohbE6ZbXyNVKQfqmHbqpsK2x6437T5vA&s=10",
+    "name2": "Torino",
+    "champ": "Football. Italie. Série A",
+    "heure": "19H45",
+    "date": "21/11/2026",
+    "pro": "Bouble chance: 1X"
     }
 ]
  
