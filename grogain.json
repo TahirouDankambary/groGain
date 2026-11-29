@@ -1,104 +1,75 @@
 
  [
    {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_7owq_47E7hHOYR8_Qv0c4BvXeetIf5Itk7EC9O0oQQ&s",
-    "name1": "Machester City",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZr2Hcf_uDkGqJm6nTZxB5D9e_ySRpzQM9xZmvWX4vjQ&s=10",
-    "name2": "Fulham",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVGF05PBj0mKN47ojB_UWE5d_azebO6MTxj5VqfThTXQ&s=10",
+    "name1": "Everton",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLG_6Wlsi_RsNOG1Quo6821331wVQDkGJ97f8X32CsCg&s=10",
+    "name2": "Liverpool",
     "champ": "Football. Angleterre. Premier League",
-    "heure": "12H30",
-    "date": "21/11/2026",
-    "pro": "1X2: V1"
+    "heure": "12H00",
+    "date": "29/11/2026",
+    "pro": "1X2: V2"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwDINgj2dS1si6hz4AsYrwm8DVzOnB-pYZ2YPewOJXsw&s=10",
-    "name1": "Newcastle United",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK_vcfO-A0toLZIytdy7tBcyBp6SS6s5vX_LZeACoHJQ&s",
-    "name2": "Arsenal",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6xCFGNf6oMfZGNgMGOKCoDBvkcgLsAffWuvICSpOBMg&s=10",
+    "name1": "Bighton Hove Albion",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwDINgj2dS1si6hz4AsYrwm8DVzOnB-pYZ2YPewOJXsw&s=10",
+    "name2": "Newcastle United",
     "champ": "Football. Angleterre. Premier League",
-    "heure": "17H30",
-    "date": "21/11/2026",
-    "pro": "2X"
+    "heure": "14H05",
+    "date": "29/11/2026",
+    "pro": "Deux équipe vont marquer: OUI"
   },
     {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc8HwyxhS2jGqg_5QZLj3xm12HSO3vIC36zWQdd1BPig&s",
-    "name1": "Eintracht Frankfurt",
-    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/6/66/Logo_TSG_1899_Hoffenheim_2025.svg/1280px-Logo_TSG_1899_Hoffenheim_2025.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "name2": "TSG 1899 Hoffenheim",
-    "champ": "Football. Allemagne. Bundesliga",
-    "heure": "14H030",
-    "date": "21/11/2026",
-    "pro": "Deux équipe vont Marquer: OUI"
-  },
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZUI8s68TcwjlBZTAELHX_bSnz9BhFES5wi-rp-gMyGg&s=10",
-    "name1": "Bayern 04 Leverkusen",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyQFslqMMTAvWXdhBhyXVfy069QOZy1F8fyqCo9x-45Q&s=10",
-    "name2": "Paterborn 07",
-    "champ": "Football. Allemagne. Bundesliga",
-    "heure": "14H30",
-    "date": "21/11/2026",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzi9UjX9FyKz9Lxp60w2USdJkQiVFba9-UGZUJYA_Mg&s=10",
+    "name1": "Crystal Palace",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5NYJtWIJBmc9Bwa-wdiXwR2C-2T3LBoZA_7lkaHurcA&s",
+    "name2": "Hull City",
+    "champ": "Football. Angleterre. Premier League",
+    "heure": "14H05",
+    "date": "29/11/2026",
     "pro": "1X2: V1"
-  },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhFT-cjWGNpOMLuiXDzrw_-U4KUFT0-RAJa0HKaZ_hrA&s=10",
-    "name1": "Borussia Monchengladbach",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE5GfiRYDTH7m731WflvSxIgPk8smJoHOr54qZPjPoLQ&s=10",
-    "name2": "Borussia Dortmund",
-    "champ": "Football. Allemagne. Bundesliga",
-    "heure": "14H30",
-    "date": "21/11/2026",
-    "pro": "2X ET TP ((1.5)- OUI"
   },
   {
-    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0BsZDKoFP51CEGPYKS94kppZV2mvln-Cb1oqDm94rTg&s=10",
-    "name1": "Elversberg",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzA9lUtnRMgCmsOmeD_86unK4RXzNyC1YBL4QCYPSmJA&s=10",
-    "name2": "Fribourg",
-    "champ": "Football. Allemagne. Bundesliga",
-    "heure": "14H30",
-    "date": "21/11/2026",
-    "pro": "Double chance: 2X"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3CC8kRRzcLq2uXFqPS23J17eBuDHiswczhrb5gKLC3Q&s=10",
+    "name1": "Sunderland",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH_RnWd8QptebgLz7VH5UVftWFMcZHP0kqTHs2knihbw&s=10",
+    "name2": "Tottenham Hotspur",
+    "champ": "Football. Angleterre. Premier League",
+    "heure": "14H05",
+    "date": "29/11/2026",
+    "pro": "2X ET TP (1.5)- OUI"
   },  
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmzhjEEABv1D0Hp4ZWZumIVIbJSQGEwNN1kEQpebmOTA&s",
-    "name1": "Deportivo Alaves",
-    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/d/d3/Logo_RC_Deportivo_2026.svg/1280px-Logo_RC_Deportivo_2026.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "name2": "Deportivo de A Coruna",
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK_vcfO-A0toLZIytdy7tBcyBp6SS6s5vX_LZeACoHJQ&s",
+    "name1": "Arsenal",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0AxFOqhS1X9aRuhnFp4all26_FAdqVFa00QuYKT7JkA&s",
+    "name2": "Manchester City",
+    "champ": "Football. Angleterre. Premier League",
+    "heure": "16H30",
+    "date": "29/11/2026",
+    "pro": "Deux équipes vont marquer: OUI"
+  },
+  {
+    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX6gDQf7rReif2Pg5oLKQZKn1vHo7cda1SxyaQMlFV9A&s",
+    "name1": "Valencia",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdOxKssypug2GzAmT5RjFods0mbTSnLLbS8q4LLZaf7g&s=10",
+    "name2": "Osasuna",
     "champ": "Football. Espagne. La Liga",
     "heure": "13H00",
-    "date": "21/11/2026",
+    "date": "29/11/2026",
     "pro": "Double chance: 1X"
-   },  
+  },  
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiQu68VvJa9Wq1HLjHvDwblbg5AXQQIdDjONRovWI57g&s=10",
-    "name1": "Como",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmVBZoUTGMMEQj_uayTSXMBliq2H-K33lvGlqyqpkjcA&s",
-    "name2": "Cagliari Calcio",
-    "champ": "Football. Italie. Série A",
-    "heure": "14H00",
-    "date": "21/11/2026",
-    "pro": "1X2: V1"
-   },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjn0yLa9cqoL0FBOrSANQ16x7E-M2ukJX4mFJT4YKPAQ&s=10",
-    "name1": "Parma",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSnM9utEsA8fsEDkwL-eCO6xk33jpZqlTzbd2LMteCg&s=10",
-    "name2": "Roma",
-    "champ": "Football. Italie. Série A",
-    "heure": "17H00",
-    "date": "21/11/2026",
-    "pro": "1X2: V2"
-   },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNYAl4ejUrw8HcYVBEaTftGd-1pVbHLWfsuM83val9-A&s=10",
-    "name1": "SSC Naples",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFfBuwZy_y2mohbE6ZbXyNVKQfqmHbqpsK2x6437T5vA&s=10",
-    "name2": "Torino",
-    "champ": "Football. Italie. Série A",
-    "heure": "19H45",
-    "date": "21/11/2026",
-    "pro": "Bouble chance: 1X"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr3cQExf7-uf6rJDLxw7Z2sPS6FNLMqxWiL3m9IL2gNA&s=10",
+    "name1": "Celta de Vigo",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzY5HKSUQFp0QBRVpcbPHIJ8_ohSPi7Eq1LqBQvjxXAQ&s=10",
+    "name2": "Villarreal",
+    "champ": "Football. Espagne. La Liga",
+    "heure": "17H30",
+    "date": "29/11/2026",
+    "pro": "Double chance: 2X"
+   
     }
 ]
  
