@@ -1,94 +1,66 @@
 
  [
    {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2nVnlrYEI1baZWZ3bGWhvA3-Po8J_jnSAVNdJdMBsUg&s=10",
-    "name1": "Chelsea",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLG_6Wlsi_RsNOG1Quo6821331wVQDkGJ97f8X32CsCg&s=10",
-    "name2": "Liverpool",
-    "champ": "Football. Angleterre. Premier League",
-    "heure": "12H30",
-    "date": "05/12/2026",
-    "pro": "Deux équipes vont marquer: OUI"
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/13/Real_betis_logo.svg/1280px-Real_betis_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name1": "Real Betis (19)",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT20hr3GgB_FrdJgZ9NWnPKR7Efn_2IwrEwInNpPvO65g&s",
+    "name2": "Como U19",
+    "champ": "Football. Ligue des jeunes de l'UEFA",
+    "heure": "12H00",
+    "date": "09/12/2026",
+    "pro": "V1 ET TP (1.5)- OUI"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfCXiUBXuuxOYnFiVH_woCfGCc-3eOwWGvMbnJamKPwg&s=10",
-    "name1": "Aston Villa",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzi9UjX9FyKz9Lxp60w2USdJkQiVFba9-UGZUJYA_Mg&s=10",
-    "name2": "Crystal Palace",
-    "champ": "Football. Angleterre. Premier League",
-    "heure": "15H00",
-    "date": "05/12/2026",
-    "pro": "Total: (+2)"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW_5FbSTZmcbwaPLJdrsODVjknlINL_ujGQsfguVBhQQ&s",
+    "name1": "Slovan Bratislava U19",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlDAL7WXvc6y4xb810pCuYByShc3GIm9uIQvi4xLw_A&s=10",
+    "name2": "Shaktar Donetsk U19",
+    "champ": "Football. Ligue des jeunes de l'UEFA",
+    "heure": "12H00",
+    "date": "09/12/2026",
+    "pro": "Deux equipes marquer: OUI"
   },
     {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0DJAGOPS4iMQLeUOObJLfl-_-h4ufY2cUJmk-AN9F2Q&s=10",
-    "name1": "Leeds United",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfTnXcpojIK9ggmrNKrGf9Rg6vMbkwNM5-GxZSBoYemg&s=10",
-    "name2": "Ipswich Town",
-    "champ": "Football. Angleterre. Premier League",
-    "heure": "15H00",
-    "date": "05/12/2026",
-    "pro": "1X2: V1"
+    "photo1": "https://upload.wikimedia.org/wikipedia/en/c/c2/Red_Star_Belgrade_crest.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "name1": "Crvena Zvedda U19",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSErnMDHPxW5Ix34QcvImTa6N1BXOZYIWINtoJExTwe6Q&s=10",
+    "name2": "Salzbourg U19",
+    "champ": "Football. Ligue des jeunes de l'UEFA",
+    "heure": "12H00",
+    "date": "09/12/2026",
+    "pro": "1X2: V2"
   },
   {
-    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4a/Bayer_04_Leverkusen_%28logo%29.svg/3840px-Bayer_04_Leverkusen_%28logo%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "name1": "Bayern 04 Leverkusen",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZJ4eQ08hRl3ubU5_BaGQ88DPB66Bv69oVnqT3IApgeA&s=10",
-    "name2": "Borussia Monchengladbach",
-    "champ": "Football. Allemagne. Bundesliga",
-    "heure": "14H30",
-    "date": "05/12/2026",
-    "pro": "V1 ET TP (2.5)- OUI"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCirFxVT4rjJjMulKCBUsl0eFE705nhEjqDwzLSZ5A_A&s=10",
+    "name1": "LASK Linz U19",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8MrqTtmblZAXrnpbceNt5BDzECseyk4sEQ668v-d-ZQ&s",
+    "name2": "Fenerbahce U19",
+    "champ": "Football. Ligue des jeunes de l'UEFA",
+    "heure": "12H30",
+    "date": "09/12/2026",
+    "pro": "Deux équipes vont marquer: OUI"
   },  
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbg0qNs3rmq-7WHwQIr-orDnitxJVFR6biaduarF_aFg&s=10",
-    "name1": "RasenBallsport Leipzig",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj3O1Nvj3DyuKVCOxEI-nei_az2DY3iWXuuvQqqJyNdg&s=10",
-    "name2": "FSV Mayence 05",
-    "champ": "Football. Allemagne. Bundesliga",
-    "heure": "14H30",
-    "date": "05/12/2026",
-    "pro": "V1 ET TP (1.5): OUI"
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/3/34/Logo_Arsenal_FC_2002.svg/langfr-250px-Logo_Arsenal_FC_2002.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "name1": "Arsenal U19",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo2cpxCtTPJUzgTDtrVB3XWxAPn_mxrJpGhuvvZ33i2g&s=10",
+    "name2": "Real Madrid U19",
+    "champ": "Football. Ligue des jeunes de l'UEFA",
+    "heure": "13H00",
+    "date": "09/12/2026",
+    "pro": ":Deux équipes vont marquer: OUI"
   },
   {
-    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx4yCHifmVC4-VASmfxSLcHvGLBvuV2QlhBTlP32bnMw&s=10",
-    "name1": "Rayo Valleano",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA6NtfV0wYFPwsGt8GBDeJKDRek6d0uAen_PIfK5btXg&s=10",
-    "name2": "Levante UD",
-    "champ": "Football. Espagne. La Liga",
-    "heure": "15H15",
-    "date": "05/12/2026",
-    "pro": "Double chance: 1X"
-  },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_3Vlj6Rb--5eZBIxWujun7z2qS9FtfqayJDInYaWzeQ&s=10",
-    "name1": "Barcelone",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr3cQExf7-uf6rJDLxw7Z2sPS6FNLMqxWiL3m9IL2gNA&s=10",
-    "name2": "Celta de Vigo",
-    "champ": "Football. Espagne. La Liga",
-    "heure": "20H00",
-    "date": "05/12/2026",
-    "pro": "V1 ET TP (2.5)- OUI"
-   },
-  {
-    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS999ET9NWeEWQlV1a9W2I6afMxkdZQ88UOZw8L5xuxiw&s",
-    "name1": "Frosinone Calcio",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOjO0HhE9lEUsdOVb5OYUIWwpp6rGCWLgafhT6InMJzQ&s=10",
-    "name2": "Inter Milan",
-    "champ": "Football. Italie. Série A",
-    "heure": "17H00",
-    "date": "05/12/2026",
-    "pro": "Total: (+2)"
-  },  
-  {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNYAl4ejUrw8HcYVBEaTftGd-1pVbHLWfsuM83val9-A&s=10",
-    "name1": "SSC Naoles",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK0LIi5E8pPUms6fnu_NDLZZzQntMCazY7PnvVFLSt9g&s=10",
-    "name2": "Lecce",
-    "champ": "Football. Italie. Série A",
-    "heure": "19H45",
-    "date": "05/12/2026",
-    "pro": "1X2: V1"
+    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4uh3v8PPyjsm7wTNjUEw3AGZUwgYShsT9nOpn8UVKOw&s=10",
+    "name1": "Borussia Dortmund U19",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ZIKv8Q9mVA1LF6H7M7IEUJz8Ru0f9Iva5hj4z6wUGA&s=10",
+    "name2": "Internazionale Milano U19",
+    "champ": "Football. Ligue des jeunes de l'UEFA",
+    "heure": "13H00",
+    "date": "09/12/2026",
+    "pro": "Deux équipes vont marquer: OUI"
+ 
+  
     }
 ]
  
