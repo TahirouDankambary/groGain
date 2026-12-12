@@ -1,64 +1,84 @@
 
  [
    {
-    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/1/13/Real_betis_logo.svg/1280px-Real_betis_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "name1": "Real Betis (19)",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT20hr3GgB_FrdJgZ9NWnPKR7Efn_2IwrEwInNpPvO65g&s",
-    "name2": "Como U19",
-    "champ": "Football. Ligue des jeunes de l'UEFA",
-    "heure": "12H00",
-    "date": "09/12/2026",
-    "pro": "V1 ET TP (1.5) - OUI"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyQFslqMMTAvWXdhBhyXVfy069QOZy1F8fyqCo9x-45Q&s=10",
+    "name1": "Paderborn 07",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDJOpencwt2kxfjg-WHDjVGyiZQRtzeOxBSEyOrsVKvw&s",
+    "name2": "Elversberg",
+    "champ": "Football. Allemagne. Bundesliga",
+    "heure": "14H30",
+    "date": "12/12/2026",
+    "pro": "Deux équipes vont marquer: OUI"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW_5FbSTZmcbwaPLJdrsODVjknlINL_ujGQsfguVBhQQ&s",
-    "name1": "Slovan Bratislava U19",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYlDAL7WXvc6y4xb810pCuYByShc3GIm9uIQvi4xLw_A&s=10",
-    "name2": "Shaktar Donetsk U19",
-    "champ": "Football. Ligue des jeunes de l'UEFA",
-    "heure": "12H00",
-    "date": "09/12/2026",
-    "pro": "Deux equipes marquer: OUI"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZJ4eQ08hRl3ubU5_BaGQ88DPB66Bv69oVnqT3IApgeA&s=10",
+    "name1": "Borussia Monchengladbach",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmJPEvbhP4Cl2VcCKnQuevTDhxqA8p3GTYk3nYoTRlZA&s=10",
+    "name2": "Eintracht Frankfurt",
+    "champ": "Football. Allemagne. Bundesliga",
+    "heure": "17H30",
+    "date": "12/12/2026",
+    "pro": "Doubble chance: 2X"
   },
     {
-    "photo1": "https://upload.wikimedia.org/wikipedia/en/c/c2/Red_Star_Belgrade_crest.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-    "name1": "Crvena Zvedda U19",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSErnMDHPxW5Ix34QcvImTa6N1BXOZYIWINtoJExTwe6Q&s=10",
-    "name2": "Salzbourg U19",
-    "champ": "Football. Ligue des jeunes de l'UEFA",
-    "heure": "12H00",
-    "date": "09/12/2026",
-    "pro": "1X2: V2"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA6NtfV0wYFPwsGt8GBDeJKDRek6d0uAen_PIfK5btXg&s=10",
+    "name1": "Levante UD",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Dir34KqDiDbyaoLH9LHPunVxVNnio1fL4pcGfTDj3g&s=10",
+    "name2": "Deportivo Alaves",
+    "champ": "Football. Espagne. La Liga",
+    "heure": "13H00",
+    "date": "12/12/2026",
+    "pro": "Double chance: 2X"
   },
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCirFxVT4rjJjMulKCBUsl0eFE705nhEjqDwzLSZ5A_A&s=10",
-    "name1": "LASK Linz U19",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8MrqTtmblZAXrnpbceNt5BDzECseyk4sEQ668v-d-ZQ&s",
-    "name2": "Fenerbahce U19",
-    "champ": "Football. Ligue des jeunes de l'UEFA",
-    "heure": "12H30",
-    "date": "09/12/2026",
-    "pro": "Deux équipes vont marquer: OUI"
+    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/0/0b/Cagliari_Calcio_1920_logo.svg/1280px-Cagliari_Calcio_1920_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name1": "Cagliari Calcio",
+    "photo2": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c0/Logo_Venezia_FC_2026.svg/1280px-Logo_Venezia_FC_2026.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name2": "Venice FC",
+    "champ": "Football. Italie. Séries A",
+    "heure": "14H00",
+    "date": "12/12/2026",
+    "pro": "Total: (+2)"
   },  
   {
-    "photo1": "https://thumb.wikimedia.org/wikipedia/fr/thumb/3/34/Logo_Arsenal_FC_2002.svg/langfr-250px-Logo_Arsenal_FC_2002.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "name1": "Arsenal U19",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo2cpxCtTPJUzgTDtrVB3XWxAPn_mxrJpGhuvvZ33i2g&s=10",
-    "name2": "Real Madrid U19",
-    "champ": "Football. Ligue des jeunes de l'UEFA",
-    "heure": "13H00",
-    "date": "09/12/2026",
-    "pro": "Deux équipes vont marquer: OUI"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK0LIi5E8pPUms6fnu_NDLZZzQntMCazY7PnvVFLSt9g&s=10",
+    "name1": "Lecce",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIL_kWrUHyiON3iWAyRQRYNMKdBB2IQFoaUWQA2BXA_g&s",
+    "name2": "Sassuolo Calcio",
+    "champ": "Football. Italie. Séries A",
+    "heure": "17H00",
+    "date": "12/12/2026",
+    "pro": "Total: (+2)"
   },
   {
-    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4uh3v8PPyjsm7wTNjUEw3AGZUwgYShsT9nOpn8UVKOw&s=10",
-    "name1": "Borussia Dortmund U19",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ZIKv8Q9mVA1LF6H7M7IEUJz8Ru0f9Iva5hj4z6wUGA&s=10",
-    "name2": "Internazionale Milano U19",
-    "champ": "Football. Ligue des jeunes de l'UEFA",
-    "heure": "13H00",
-    "date": "09/12/2026",
-    "pro": "Deux équipes vont marquer: OUI"
+    "photo1":"https://upload.wikimedia.org/wikipedia/commons/9/99/Calcio_Como_-_logo_%28Italy%2C_2019-%29.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "name1": "Como",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkdM3I0U3sRUjqZSPonfrgd_1VDufI-OeJq1kwJ_lL6Q&s=10",
+    "name2": "Bologna 1909",
+    "champ": "Football. Italie. Séries A",
+    "heure": "19H45",
+    "date": "12/12/2026",
+    "pro": "Total: (+2)"
+   },  
+  {
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhB6rJFZ7l_hk8SwEdq_34qEXV0b65qXGFXsEnXINwRg&s=10",
+    "name1": "Paris Saint-Germain",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAyFdR2IeGV-IY5l2bLqrAc1BY8JvvcmIZeed6q8UrAw&s=10",
+    "name2": "Paris",
+    "champ": "Football. France. Ligue 1",
+    "heure": "16H15",
+    "date": "12/12/2026",
+    "pro": "Total: (+0.5)"
+  },
+  {
+    "photo1":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDgPs_jyBSYBMvA1oDqZxqeiml7uwMQWjWr443yMzXCQ&s=10",
+    "name1": "State Brestois 29",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcsU_5D767JGEj_oLqrDKKTf3ybWRXgCdnH7jqHLJQfA&s=10",
+    "name2": "Troyers AC",
+    "champ": "Football. France. Ligue 1",
+    "heure": "19H45",
+    "date": "12/12/2026",
+    "pro": "Double chance: 1X"
     }
 ]
  
